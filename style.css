@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body h2{
+    font-weight: 600;
+}
+body h5{
+    font-weight: 300;
+}
+body{
+    font-family: "Poppins" ;
+
+}
+header{
+    background: black;
+    color: white;
+    text-align: center;
+    padding:   14px;
+}
+button{
+    margin-right: 20px;
+}
+header nav ul li{
+     display: inline;
+     margin-left: 40px;
+
+
+}
+.nav{
+    background-color: aliceblue;
+    text-align: center;
+    padding: 12px;
+}
+.nav a{
+    text-decoration: none;
+    color: blue;
+}
+.hero h1 , h5{
+    text-align: center;
+}
+.hero h1{
+    margin-top: 40px;
+    font-size: 40px;
+    color: white;
+
+
+}
+.hero h5{
+    margin-top: 8px;
+    font-size: 25px;
+    color: white;
+}
+button{
+    padding: 12px 24px;
+    border-radius: 50px;
+    border: none;
+    margin-top: 10px;
+
+
+}
+.hero img{
+    width: 100%;
+    position: absolute;
+    height: 540px;
+}
+.btn1{
+   color: white;
+   background-color: #0071E3;
+}
+.btn2 {
+    background-color: transparent;
+    color: #0071E3;
+    border: 1px solid #0071E3 ;
+    transition: 0.1s;   
+
+
+}
+.btn2:hover{
+    background-color: #0071E3;
+    color: white;
+    
+}
+
+.content{
+    text-align: center;
+    margin-top: -540px;
+    color: white;
+}
+button{
+    cursor: pointer;
+}
+.content h2{
+    font-size: 52px;
+    padding-top: 20px;
+}
+.content h4{
+    text-align: center;
+}
+.cotnt2{
+    margin-top: 400px;
+}
+.content2{
+    color: black;
+}
+.content2 h4{
+    font-size:23px ;
+    font-weight: 400;
+    
+}
+.cont3{
+    margin-top: 365px;
+}
+.box{
+    width: 49%;
+    background-color: #F5F5F7;
+    color: rgb(17, 16, 16);
+    text-align: center;
+    margin-top: 400px;
+    height: 450px;
+
+}
+.box{
+    padding-top:50px ;
+    font-size: x-large;
+}
+.box1{
+    width: 49%;
+    text-align: center;
+    margin: 6px;
+    padding: 16px;
+    margin-top: 400px;
+    height: 450px;
+    background-color: #F5F5F7;
+    color: black;
+
+}
+.box1{
+    padding-top:50px ;
+    font-size: x-large;
+}
+.good{
+    
+    display: flex;
+}
+.box2{
+    width: 49%;
+    text-align: center;
+    margin: 6px;
+    padding: 16px;
+    height: 450px;
+    background-color: #F5F5F7;
+    color: black;
+    padding-top:50px ;
+    font-size: x-large;
+}
+.box2{
+    padding-top:50px ;
+    font-size: x-large;
+}
+
+.box3{
+    width: 49%;
+    text-align: center;
+    margin: 6px;
+    padding: 16px;
+    height: 450px;
+    background-color: #F5F5F7;
+    color: black;
+
+}
+.box3{
+    padding-top:50px ;
+    font-size: x-large;
+}
+.good1{
+    display: flex;
+}
+
+
+.box4{
+    width: 49%;
+    text-align: center;
+    margin: 6px;
+    padding: 16px;
+    height: 450px;
+    background-color: #F5F5F7;
+    color: black;
+
+}
+.box4{
+    padding-top:50px ;
+    font-size: x-large;
+}
+.box5{
+    width: 49%;
+    text-align: center;
+    margin: 6px;
+    padding: 16px;
+    height: 450px;
+    background-color: #F5F5F7;
+    color: black;
+
+}
+.box5{
+    padding-top:50px ;
+    font-size: x-large;
+}
+.good2{
+    display: flex;
+}
+.footer-container{
+    margin-top: 60px;
+    margin-right: 120px;
+    margin-left: 120px;
+    text-align: justify;
+    color: rgba(0, 0, 0, 0.719);
+    margin-bottom: 15px;
+    font-size: 14px;
+
+
+}
+.box{
+    background-image: url('https://www.apple.com/v/home/ch/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_small_2x.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.box1{
+    background-image: url('https://www.apple.com/v/home/ch/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_small_2x.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.box2{
+    background-image: url('https://www.apple.com/v/home/ch/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_small_2x.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.box3{
+    background-image: url('https://www.apple.com/v/home/ch/images/promos/ipad-air/promo_ipad_air_avail__6i02t7nujr62_small_2x.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.box4{
+    background-image: url('https://www.apple.com/v/home/ch/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_small_2x.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.box5{
+    background-image: url('https://www.apple.com/v/home/ch/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_small_2x.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.items-footer{
+    display: flex;
+    line-height: 25px;
+    gap: 80px;
+    padding: 10px 140px;
+
+}
+.items-footer h3{
+    font-size: 12px;
+    font-weight: 400;
+}
+.items-footer h2{
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+hr{
+    width: 80%;
+    margin: auto;
+}
+.lines a{
+    color: #0071E3;
+    font-size: 14px;
+
+}
+.lines p{
+    margin: 0 10vw;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+.last-footer-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 140px;
+}
+.part{
+    display: flex;
+    gap: 38px;
+    color: rgba(0, 0, 0, 0.937);
+}
+.part h3{
+    font-size: 12px;
+    font-weight: 200;
+}
+.part h4{
+    font-size: 12px;
+    font-weight: 200;
+}
+.LastH4{
+    color: rgba(0, 0, 0, 0.923);
+    font-weight: 200;
+    font-size: 12px;
+}
